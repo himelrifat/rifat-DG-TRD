@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Rifat Hasan | Digital Marketer &amp; Forex Analyst</title>
+    <meta name="description" content="Dark editorial portfolio of Mohammad Rifat Hasan: 4+ years experience in Meta Ads, Google Ads, Content Marketing, Keyword Research, Website Samples, and Forex Market Analysis, Money & Risk Management, and Beginner Trading Course.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Anton / Oswald for condensed editorial display, Caveat for script, Plus Jakarta Sans & Hind Siliguri for UI & Bengali -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Anton"', '"Oswald"', 'sans-serif'],
+                        condensed: ['"Oswald"', '"Plus Jakarta Sans"', 'sans-serif'],
+                        script: ['"Caveat"', 'cursive'],
+                        sans: ['"Plus Jakarta Sans"', '"Hind Siliguri"', 'sans-serif'],
+                        bengali: ['"Hind Siliguri"', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#050507',
+                            900: '#08080a',
+                            850: '#0d0d10',
+                            800: '#111114',
+                            700: '#19191f',
+                        },
+                        crimson: {
+                            950: '#260505',
+                            900: '#4a0808',
+                            800: '#6e0d0d',
+                            700: '#8b1111',
+                            600: '#a31616',
+                            500: '#c21b1b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Core Dark Editorial Surfaces & Grid Lines */
+        body {
+            background-color: #08080a;
+            color: #f4f4f6;
+            overflow-x: hidden;
+        }
+
+        .editorial-grid-lines {
+            background-image:
+                linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 80px 80px;
+        }
+
+        .crimson-panel {
+            background: radial-gradient(circle at 80% 20%, rgba(163, 22, 22, 0.42), rgba(139, 17, 17, 0.22) 55%, rgba(13, 13, 16, 0.96) 100%);
+            border: 1px solid rgba(163, 22, 22, 0.35);
+        }
+
+        .obsidian-card {
+            background-color: #111114;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+        }
+
+        .obsidian-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(194, 27, 27, 0.65);
+            box-shadow: 0 18px 36px -14px rgba(163, 22, 22, 0.32);
+        }
+
+        /* Giant Condensed Background PORTFOLIO Wordmark */
+        .hero-portfolio-wordmark {
+            font-family: 'Anton', 'Oswald', sans-serif;
+            letter-spacing: 0.015em;
+            line-height: 0.84;
+            color: rgba(163, 22, 22, 0.82);
+            text-shadow: 0 12px 45px rgba(0, 0, 0, 0.75);
+            user-select: none;
+        }
+
+        /* Subtle Editorial Animations */
+        @keyframes editorialFadeUp {
+            0% {
+                opacity: 0;
+                transform: translate3d(0, 18px, 0);
+            }
+            100% {
+                opacity: 1;
+                transform: translate3d(0, 0, 0);
+            }
+        }
+
+        @keyframes portraitFloat {
+            0%, 100% {
+                transform: translate3d(0, 0px, 0);
+            }
+            50% {
+                transform: translate3d(0, -6px, 0);
+            }
+        }
+
+        @keyframes pulseGlowRed {
+            0%, 100% {
+                opacity: 0.65;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.95;
+                transform: scale(1.04);
+            }
+        }
+
+        .anim-enter {
+            opacity: 0;
+            animation: editorialFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .delay-1 { animation-delay: 0.08s; }
+        .delay-2 { animation-delay: 0.16s; }
+        .delay-3 { animation-delay: 0.24s; }
+        .delay-4 { animation-delay: 0.32s; }
+
+        .portrait-float {
+            animation: portraitFloat 6.5s ease-in-out infinite;
+        }
+
+        /* Seamless Dark Cutout Blending & Masking */
+        .cutout-blend-stage {
+            position: relative;
+            mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 74%, rgba(0, 0, 0, 0) 100%);
+            -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 74%, rgba(0, 0, 0, 0) 100%);
+        }
+
+        .cutout-portrait-img {
+            mix-blend-mode: normal;
+            transform: scale(1.06);
+            transform-origin: bottom center;
+            filter: contrast(1.05) brightness(1.02) drop-shadow(0 18px 28px rgba(0, 0, 0, 0.85));
+            transition: opacity 0.35s ease, transform 0.35s ease;
+        }
+
+        .red-aura-pulse {
+            animation: pulseGlowRed 7s ease-in-out infinite;
+        }
+
+        /* Scroll Reveal */
+        .reveal-item {
+            opacity: 0;
+            transform: translate3d(0, 18px, 0);
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal-item.is-visible {
+            opacity: 1;
+            transform: translate3d(0, 0, 0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .anim-enter,
+            .portrait-float,
+            .red-aura-pulse,
+            .reveal-item,
+            .obsidian-card {
+                animation: none !important;
+                transition: none !important;
+                opacity: 1 !important;
+                transform: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-crimson-600/40 selection:text-white">
+
+    <!-- TOP EDITORIAL HEADER BAR -->
+    <header class="sticky top-0 z-50 bg-[#08080a]/92 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <!-- Left Label -->
+            <div class="flex items-center gap-3">
+                <span class="inline-block w-2 h-2 bg-crimson-500 rotate-45"></span>
+                <a href="#" class="font-condensed text-xs sm:text-sm font-bold tracking-[0.18em] uppercase text-white hover:text-crimson-500 transition-colors">
+                    DIGITAL MARKETER &amp; FOREX ANALYST
+                </a>
+            </div>
+
+            <!-- Center Quick Navigation (Desktop) -->
+            <nav class="hidden lg:flex items-center gap-6 text-[11px] font-condensed uppercase tracking-[0.16em] text-zinc-400">
+                <a href="#profile" class="hover:text-white transition-colors">Profile</a>
+                <a href="#contact-strip" class="hover:text-white transition-colors">Direct Contact</a>
+                <a href="#selected-work" class="hover:text-white transition-colors">Selected Work</a>
+                <a href="#skills-process" class="hover:text-white transition-colors">Skills &amp; Process</a>
+                <a href="#work-together" class="hover:text-white transition-colors">Work Together</a>
+            </nav>
+
+            <!-- Right Status Indicator -->
+            <div class="flex items-center gap-3">
+                <div class="inline-flex items-center gap-2 font-condensed text-[11px] sm:text-xs font-semibold tracking-[0.14em] uppercase text-zinc-300">
+                    <span>AVAILABLE WORLDWIDE &bull; 4+ YEARS EXPERIENCE</span>
+                    <span class="w-2 h-2 rounded-full bg-crimson-500 animate-pulse"></span>
+                </div>
+                <button id="mobile-menu-toggle" type="button" aria-label="Toggle Menu" class="lg:hidden p-2 rounded bg-obsidian-800 border border-white/10 text-zinc-200 hover:text-white">
+                    <i data-lucide="menu" class="w-4 h-4"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Drawer -->
+        <div id="mobile-nav" class="hidden lg:hidden border-t border-white/10 bg-[#08080a] px-4 py-4 space-y-2">
+            <a href="#profile" class="mobile-link block px-3 py-2 text-xs font-condensed uppercase tracking-[0.16em] text-zinc-300 hover:text-white">Profile</a>
+            <a href="#contact-strip" class="mobile-link block px-3 py-2 text-xs font-condensed uppercase tracking-[0.16em] text-zinc-300 hover:text-white">Direct Contact</a>
+            <a href="#selected-work" class="mobile-link block px-3 py-2 text-xs font-condensed uppercase tracking-[0.16em] text-zinc-300 hover:text-white">Selected Work</a>
+            <a href="#skills-process" class="mobile-link block px-3 py-2 text-xs font-condensed uppercase tracking-[0.16em] text-zinc-300 hover:text-white">Skills &amp; Process</a>
+            <a href="#work-together" class="mobile-link block px-3 py-2 text-xs font-condensed uppercase tracking-[0.16em] text-zinc-300 hover:text-white">Work Together</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO CENTERPIECE WITH GIANT CONDENSED 'PORTFOLIO' WORDMARK & PORTRAIT -->
+        <section id="profile" class="relative overflow-hidden border-b border-white/10 editorial-grid-lines pt-8 pb-14 lg:pt-12 lg:pb-16">
+            <!-- Deep Crimson Ambient Glow -->
+            <div class="pointer-events-none absolute top-10 left-1/2 -translate-x-1/2 w-[36rem] h-[22rem] rounded-full bg-crimson-700/25 blur-[120px] red-aura-pulse"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Giant Condensed Background Wordmark -->
+                <div class="relative flex flex-col items-center">
+                    <div aria-hidden="true" class="w-full text-center overflow-hidden pointer-events-none select-none -mb-6 sm:-mb-12 md:-mb-16 lg:-mb-20">
+                        <span class="hero-portfolio-wordmark block text-[21vw] sm:text-[18.5vw] lg:text-[15.5rem] uppercase">
+                            PORTFOLIO
+                        </span>
+                    </div>
+
+                    <!-- Centerpiece Grid: Left Name & Bio, Center Portrait, Right Editorial Stats -->
+                    <div class="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-end relative z-20">
+
+                        <!-- Left Column: Script Greeting, Display Name, Subtitle & Bio -->
+                        <div class="lg:col-span-4 order-2 lg:order-1 space-y-4 anim-enter delay-1">
+                            <div class="space-y-0.5">
+                                <p class="font-script text-2xl sm:text-3xl text-zinc-200 leading-none">
+                                    Hello, I'm
+                                </p>
+                                <h1 class="font-display text-4xl sm:text-5xl xl:text-[3.4rem] uppercase tracking-tight text-white leading-[0.95]">
+                                    MOHAMMAD<br>
+                                    <span class="text-crimson-500">RIFAT HASAN</span>
+                                </h1>
+                            </div>
+
+                            <p class="font-condensed text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-zinc-200 border-l-2 border-crimson-600 pl-3">
+                                Meta Ads &bull; Google Ads &bull; Forex Analysis
+                            </p>
+
+                            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed max-w-md">
+                                4+ years of practical experience delivering <span class="text-zinc-200 font-medium">Facebook/Meta Ads</span>, <span class="text-zinc-200 font-medium">Google Ads</span>, <span class="text-zinc-200 font-medium">Content Marketing</span>, <span class="text-zinc-200 font-medium">Keyword Research</span>, and <span class="text-zinc-200 font-medium">Website Samples</span>, alongside <span class="text-zinc-200 font-medium">Forex Market Analysis</span>, <span class="text-zinc-200 font-medium">Money &amp; Risk Management</span>, and a <span class="text-zinc-200 font-medium">Beginner Trading Course</span>.
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-2 pt-1 text-[11px] font-condensed uppercase tracking-[0.14em] text-zinc-400">
+                                <span class="inline-flex items-center gap-1.5 text-zinc-200">
+                                    <i data-lucide="globe" class="w-3.5 h-3.5 text-crimson-500"></i>
+                                    AVAILABLE WORLDWIDE &bull; NARAIL, BD
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Center Column: Portrait Frame for Mohammad Rifat Hasan -->
+                        <div class="lg:col-span-4 order-1 lg:order-2 flex flex-col items-center anim-enter delay-2">
+                            <div class="relative w-full max-w-[385px] sm:max-w-[430px] portrait-float">
+                                <!-- Crimson & Obsidian Ambient Backlight -->
+                                <div class="pointer-events-none absolute inset-x-4 top-6 bottom-4 bg-gradient-to-t from-crimson-700/40 via-crimson-600/15 to-transparent blur-2xl rounded-full"></div>
+
+                                <!-- Seamless Dark Cutout Stage -->
+                                <div id="cutout-stage" class="relative cutout-blend-stage aspect-[4/4.85] w-full flex items-end justify-center overflow-hidden">
+                                    <img
+                                        id="hero-portrait-img"
+                                        src="https://user73820.na.imgto.link/public/20261213/4a0a2d08dac057258ef1d7f3-whatsapp-pic-background-removed-1.avif"
+                                        alt="Mohammad Rifat Hasan Cutout Portrait"
+                                        class="cutout-portrait-img w-full h-full object-contain object-bottom"
+                                    >
+
+                                    <!-- Clean Inline SVG Portrait Fallback (Shown if image fails or is unavailable) -->
+                                    <div id="portrait-svg-fallback" class="hidden w-full h-full items-end justify-center px-4">
+                                        <svg viewBox="0 0 360 420" class="w-full h-full max-h-[410px] drop-shadow-[0_18px_28px_rgba(0,0,0,0.9)]" role="img" aria-label="Mohammad Rifat Hasan Editorial Silhouette">
+                                            <defs>
+                                                <linearGradient id="crimsonRim" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                    <stop offset="0%" stop-color="#c21b1b" stop-opacity="0.75" />
+                                                    <stop offset="100%" stop-color="#4a0808" stop-opacity="0.15" />
+                                                </linearGradient>
+                                                <linearGradient id="shirtTone" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                    <stop offset="0%" stop-color="#222229" />
+                                                    <stop offset="100%" stop-color="#0b0b0e" />
+                                                </linearGradient>
+                                                <linearGradient id="skinTone" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                    <stop offset="0%" stop-color="#b67d5b" />
+                                                    <stop offset="100%" stop-color="#7a4e36" />
+                                                </linearGradient>
+                                            </defs>
+                                            <ellipse cx="180" cy="210" rx="115" ry="155" fill="url(#crimsonRim)" opacity="0.35" />
+                                            <path d="M36 420 C42 325, 86 276, 144 256 L180 312 L216 256 C274 276, 318 325, 324 420 Z" fill="url(#shirtTone)" stroke="rgba(255,255,255,0.12)" stroke-width="1.2" />
+                                            <path d="M144 256 L166 274 L180 318 L194 274 L216 256 L198 242 L180 264 L162 242 Z" fill="#16161c" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+                                            <line x1="180" y1="274" x2="180" y2="415" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" />
+                                            <path d="M158 202 L158 248 C158 260, 202 260, 202 248 L202 202 Z" fill="url(#skinTone)" />
+                                            <path d="M124 128 C124 84, 150 62, 182 62 C214 62, 238 86, 238 132 C238 176, 214 218, 181 220 C148 218, 124 176, 124 128 Z" fill="url(#skinTone)" />
+                                            <path d="M122 126 C118 82, 144 42, 186 42 C222 42, 246 68, 244 108 C236 86, 216 74, 190 76 C164 78, 144 92, 134 122 C130 132, 125 134, 122 126 Z" fill="#0d0d11" />
+                                            <path d="M130 144 C132 184, 154 218, 181 220 C208 218, 230 184, 232 144 C224 156, 218 176, 204 188 C194 196, 168 196, 158 188 C144 176, 138 156, 130 144 Z" fill="#121216" opacity="0.92" />
+                                            <path d="M162 164 C170 158, 192 158, 200 164 C192 168, 170 168, 162 164 Z" fill="#121216" />
+                                            <path d="M146 124 Q158 118 169 123" fill="none" stroke="#111115" stroke-width="3" stroke-linecap="round" />
+                                            <path d="M193 123 Q204 118 216 124" fill="none" stroke="#111115" stroke-width="3" stroke-linecap="round" />
+                                            <circle cx="158" cy="132" r="4" fill="#111115" />
+                                            <circle cx="204" cy="132" r="4" fill="#111115" />
+                                        </svg>
+                                    </div>
+
+                                    <!-- Bottom Edge Gradient Blend into Obsidian Ground -->
+                                    <div class="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#08080a] via-[#08080a]/65 to-transparent"></div>
+                                </div>
+
+                                <!-- Clean Photo Loader & Label Strip Under Portrait -->
+                                <div class="mt-2 px-3.5 py-2.5 rounded-lg bg-obsidian-800/90 border border-white/10 flex items-center justify-between gap-2">
+                                    <div class="min-w-0">
+                                        <p class="font-condensed text-xs font-bold uppercase tracking-[0.14em] text-white truncate">MOHAMMAD RIFAT HASAN</p>
+                                        <p class="text-[11px] text-zinc-400 truncate">Digital Marketer &amp; Forex Analyst</p>
+                                    </div>
+                                    <label for="portrait-file-input" class="cursor-pointer inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-obsidian-700 hover:bg-crimson-700 border border-white/10 text-[11px] font-condensed uppercase tracking-wider text-zinc-200 hover:text-white transition-colors shrink-0">
+                                        <i data-lucide="camera" class="w-3.5 h-3.5"></i>
+                                        <span>Upload Photo</span>
+                                    </label>
+                                    <input id="portrait-file-input" type="file" accept="image/*" class="hidden">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Editorial Stat Blocks -->
+                        <div class="lg:col-span-4 order-3 flex flex-col justify-end lg:items-end space-y-5 anim-enter delay-3">
+                            <div class="w-full max-w-xs lg:text-right border-b border-white/10 pb-4">
+                                <p class="font-display text-4xl sm:text-5xl text-white leading-none">
+                                    4<span class="text-crimson-500">+</span>
+                                </p>
+                                <p class="font-condensed text-xs font-bold uppercase tracking-[0.18em] text-zinc-400 mt-1.5">
+                                    YEARS EXPERIENCE
+                                </p>
+                            </div>
+
+                            <div class="w-full max-w-xs lg:text-right border-b border-white/10 pb-4">
+                                <p class="font-display text-4xl sm:text-5xl text-white leading-none">
+                                    40<span class="text-crimson-500">+</span>
+                                </p>
+                                <p class="font-condensed text-xs font-bold uppercase tracking-[0.18em] text-zinc-400 mt-1.5">
+                                    CAMPAIGNS &amp; SAMPLES
+                                </p>
+                            </div>
+
+                            <div class="w-full max-w-xs lg:text-right pb-1">
+                                <p class="font-display text-4xl sm:text-5xl text-white leading-none">
+                                    20<span class="text-crimson-500">+</span>
+                                </p>
+                                <p class="font-condensed text-xs font-bold uppercase tracking-[0.18em] text-zinc-400 mt-1.5">
+                                    CLIENTS &amp; STUDENTS
+                                </p>
+                            </div>
+
+                            <!-- Editorial Tagline Note -->
+                            <div class="w-full max-w-xs lg:text-right pt-2">
+                                <p class="text-xs text-zinc-400 italic">
+                                    "Turning data-driven campaigns &amp; disciplined analysis into measurable growth."
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEDICATED CONTACT STRIP RIGHT AFTER PROFILE / ABOUT SECTION -->
+        <section id="contact-strip" class="bg-obsidian-850 border-b border-white/10 py-5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="rounded-lg bg-obsidian-800 border border-white/10 p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                    <div class="flex items-center gap-3">
+                        <span class="w-9 h-9 rounded bg-crimson-700/25 border border-crimson-600/50 text-crimson-500 flex items-center justify-center shrink-0">
+                            <i data-lucide="phone-call" class="w-4 h-4"></i>
+                        </span>
+                        <div>
+                            <p class="font-condensed text-xs font-bold uppercase tracking-[0.18em] text-white">DIRECT CONTACT CHANNELS</p>
+                            <p class="text-xs text-zinc-400">Reach Mohammad Rifat Hasan directly via Gmail or WhatsApp for marketing, samples, or Forex help.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
+                        <!-- Gmail Box -->
+                        <div class="flex items-center justify-between gap-2.5 px-3.5 py-2 rounded bg-obsidian-950 border border-white/10">
+                            <a href="mailto:instagramgmail06@gmail.com" class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-zinc-100 hover:text-crimson-500 transition-colors">
+                                <i data-lucide="mail" class="w-4 h-4 text-crimson-500 shrink-0"></i>
+                                <span>instagramgmail06@gmail.com</span>
+                            </a>
+                            <button type="button" onclick="copyText('instagramgmail06@gmail.com', this)" aria-label="Copy Gmail Address" class="px-2.5 py-1 rounded bg-obsidian-800 hover:bg-crimson-700 border border-white/10 text-[11px] font-condensed uppercase tracking-wider text-zinc-200 hover:text-white transition-colors">
+                                Copy
+                            </button>
+                        </div>
+
+                        <!-- WhatsApp Box -->
+                        <div class="flex items-center justify-between gap-2.5 px-3.5 py-2 rounded bg-obsidian-950 border border-white/10">
+                            <a href="https://wa.me/88018591467060" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-zinc-100 hover:text-crimson-500 transition-colors">
+                                <i data-lucide="message-circle" class="w-4 h-4 text-crimson-500 shrink-0"></i>
+                                <span>WhatsApp: 018591467060</span>
+                            </a>
+                            <button type="button" onclick="copyText('018591467060', this)" aria-label="Copy WhatsApp Number" class="px-2.5 py-1 rounded bg-obsidian-800 hover:bg-crimson-700 border border-white/10 text-[11px] font-condensed uppercase tracking-wider text-zinc-200 hover:text-white transition-colors">
+                                Copy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SELECTED PROJECTS & SERVICES SHOWCASE ROW (01, 02, 03) -->
+        <section id="selected-work" class="py-16 lg:py-20 border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Header -->
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 mb-8 border-b border-white/10 reveal-item">
+                    <div>
+                        <p class="font-condensed text-[11px] font-bold uppercase tracking-[0.2em] text-crimson-500 mb-1">
+                            CORE OFFERINGS &amp; CASE TRACKS
+                        </p>
+                        <h2 class="font-display text-2xl sm:text-3xl uppercase tracking-wide text-white">
+                            SELECTED PROJECTS &amp; SERVICES
+                        </h2>
+                    </div>
+                    <a href="#work-together" class="inline-flex items-center gap-2 font-condensed text-xs font-bold uppercase tracking-[0.16em] text-zinc-300 hover:text-crimson-500 transition-colors">
+                        <span>REQUEST A SAMPLE OR HELP</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4 text-crimson-500"></i>
+                    </a>
+                </div>
+
+                <!-- 3-Column Editorial Showcase Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Card 01 -->
+                    <article class="obsidian-card rounded-lg overflow-hidden flex flex-col justify-between reveal-item">
+                        <div>
+                            <div class="h-44 crimson-panel p-5 flex flex-col justify-between relative overflow-hidden">
+                                <div class="flex items-center justify-between">
+                                    <span class="px-2.5 py-1 rounded bg-black/55 border border-white/15 font-condensed text-[10px] font-bold uppercase tracking-[0.16em] text-white">
+                                        PAID ACQUISITION
+                                    </span>
+                                    <i data-lucide="trending-up" class="w-5 h-5 text-white/90"></i>
+                                </div>
+                                <div>
+                                    <p class="font-display text-2xl sm:text-3xl uppercase text-white leading-none tracking-tight">
+                                        META &amp; GOOGLE ADS
+                                    </p>
+                                    <p class="font-condensed text-xs uppercase tracking-[0.16em] text-zinc-200/90 mt-1">
+                                        + KEYWORD RESEARCH
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="p-5">
+                                <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                                    Targeted Facebook/Meta Ads and Google Search campaigns paired with high-intent keyword research, audience segmentation, and steady optimization.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="px-5 py-3.5 border-t border-white/10 flex items-center justify-between">
+                            <span class="font-condensed text-sm font-bold text-crimson-500 tracking-wider">01</span>
+                            <a href="#work-together" onclick="preselectTopic('Meta & Google Ads + Keyword Research')" class="inline-flex items-center gap-1.5 font-condensed text-xs font-bold uppercase tracking-[0.14em] text-white hover:text-crimson-500 transition-colors">
+                                <span>CAMPAIGNS &amp; KEYWORDS</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 02 -->
+                    <article class="obsidian-card rounded-lg overflow-hidden flex flex-col justify-between reveal-item">
+                        <div>
+                            <div class="h-44 bg-gradient-to-br from-obsidian-700 via-obsidian-850 to-crimson-950/70 border-b border-white/10 p-5 flex flex-col justify-between">
+                                <div class="flex items-center justify-between">
+                                    <span class="px-2.5 py-1 rounded bg-white/5 border border-white/15 font-condensed text-[10px] font-bold uppercase tracking-[0.16em] text-zinc-200">
+                                        CONTENT &amp; SAMPLES
+                                    </span>
+                                    <i data-lucide="layout-template" class="w-5 h-5 text-crimson-500"></i>
+                                </div>
+                                <div>
+                                    <p class="font-display text-2xl sm:text-3xl uppercase text-white leading-none tracking-tight">
+                                        CONTENT &amp; WEB SAMPLES
+                                    </p>
+                                    <p class="font-condensed text-xs uppercase tracking-[0.16em] text-zinc-400 mt-1">
+                                        FUNNELS, LANDING PAGES &amp; SAMPLE SITES
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="p-5">
+                                <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                                    Conversion-minded content marketing and ready-to-review website samples so clients can inspect clean layouts, structure, and messaging upfront.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="px-5 py-3.5 border-t border-white/10 flex items-center justify-between">
+                            <span class="font-condensed text-sm font-bold text-crimson-500 tracking-wider">02</span>
+                            <a href="#work-together" onclick="preselectTopic('Content Marketing & Website Samples')" class="inline-flex items-center gap-1.5 font-condensed text-xs font-bold uppercase tracking-[0.14em] text-white hover:text-crimson-500 transition-colors">
+                                <span>VIEW / REQUEST SAMPLES</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 03 -->
+                    <article class="obsidian-card rounded-lg overflow-hidden flex flex-col justify-between reveal-item">
+                        <div>
+                            <div class="h-44 crimson-panel p-5 flex flex-col justify-between">
+                                <div class="flex items-center justify-between">
+                                    <span class="px-2.5 py-1 rounded bg-black/55 border border-white/15 font-condensed text-[10px] font-bold uppercase tracking-[0.16em] text-white">
+                                        TRADING GUIDANCE
+                                    </span>
+                                    <i data-lucide="candlestick-chart" class="w-5 h-5 text-white/90"></i>
+                                </div>
+                                <div>
+                                    <p class="font-display text-2xl sm:text-3xl uppercase text-white leading-none tracking-tight">
+                                        FOREX ANALYSIS &amp; MENTORSHIP
+                                    </p>
+                                    <p class="font-condensed text-xs uppercase tracking-[0.16em] text-zinc-200/90 mt-1">
+                                        MARKET, MONEY &amp; RISK + BEGINNER COURSE
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="p-5">
+                                <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                                    Practical support in Forex market analysis, money management, risk management discipline, and a structured beginner trading course.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="px-5 py-3.5 border-t border-white/10 flex items-center justify-between">
+                            <span class="font-condensed text-sm font-bold text-crimson-500 tracking-wider">03</span>
+                            <a href="#work-together" onclick="preselectTopic('Forex Market Analysis & Mentorship')" class="inline-flex items-center gap-1.5 font-condensed text-xs font-bold uppercase tracking-[0.14em] text-white hover:text-crimson-500 transition-colors">
+                                <span>GET FOREX GUIDANCE</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOWER THREE-COLUMN EDITORIAL GRID: SKILLS & FOREX MENTORSHIP | WORK PROCESS | CRIMSON QUOTE CARD -->
+        <section id="skills-process" class="border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+
+                    <!-- Left Column (4 cols): Skills & Forex Mentorship -->
+                    <div class="lg:col-span-4 py-12 lg:pr-8 lg:border-r border-b lg:border-b-0 border-white/10 space-y-6 reveal-item">
+                        <div>
+                            <p class="font-condensed text-xs font-bold uppercase tracking-[0.2em] text-crimson-500">
+                                SKILLS &amp; FOREX MENTORSHIP
+                            </p>
+                            <h2 class="font-display text-2xl uppercase tracking-wide text-white mt-1">
+                                CORE CAPABILITIES
+                            </h2>
+                        </div>
+
+                        <!-- Digital Marketing & Samples List -->
+                        <div class="space-y-2.5 border-b border-white/10 pb-5">
+                            <p class="font-condensed text-[11px] font-bold uppercase tracking-[0.18em] text-zinc-400">
+                                DIGITAL MARKETING &amp; SAMPLES
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-1">
+                                <span class="px-3 py-1.5 rounded bg-obsidian-800 border border-white/10 font-condensed text-xs uppercase tracking-wider text-zinc-200">Meta Ads</span>
+                                <span class="px-3 py-1.5 rounded bg-obsidian-800 border border-white/10 font-condensed text-xs uppercase tracking-wider text-zinc-200">Google Ads</span>
+                                <span class="px-3 py-1.5 rounded bg-obsidian-800 border border-white/10 font-condensed text-xs uppercase tracking-wider text-zinc-200">Content Marketing</span>
+                                <span class="px-3 py-1.5 rounded bg-obsidian-800 border border-white/10 font-condensed text-xs uppercase tracking-wider text-zinc-200">Keyword Research</span>
+                                <span class="px-3 py-1.5 rounded bg-obsidian-800 border border-white/10 font-condensed text-xs uppercase tracking-wider text-zinc-200">Website Samples</span>
+                            </div>
+                        </div>
+
+                        <!-- Forex Mentorship & Help List -->
+                        <div class="space-y-2.5">
+                            <p class="font-condensed text-[11px] font-bold uppercase tracking-[0.18em] text-crimson-500">
+                                FOREX TRADING HELP &amp; COURSE
+                            </p>
+                            <ul class="space-y-2.5 text-xs sm:text-sm text-zinc-300">
+                                <li class="flex items-center justify-between border-b border-white/5 pb-2">
+                                    <span class="font-medium text-white">Market Analysis</span>
+                                    <span class="text-xs text-zinc-400">Charts &amp; Structure</span>
+                                </li>
+                                <li class="flex items-center justify-between border-b border-white/5 pb-2">
+                                    <span class="font-medium text-white">Money Management</span>
+                                    <span class="text-xs text-zinc-400">Position Sizing</span>
+                                </li>
+                                <li class="flex items-center justify-between border-b border-white/5 pb-2">
+                                    <span class="font-medium text-white">Risk Management</span>
+                                    <span class="text-xs text-zinc-400">Drawdown Control</span>
+                                </li>
+                                <li class="flex items-center justify-between pb-1">
+                                    <span class="font-medium text-white">Beginner Trading Course</span>
+                                    <span class="text-xs text-zinc-400">Step-by-Step Guide</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Middle Column (4 cols): Work Process (01 to 05) -->
+                    <div class="lg:col-span-4 py-12 lg:px-8 lg:border-r border-b lg:border-b-0 border-white/10 space-y-6 reveal-item">
+                        <div>
+                            <p class="font-condensed text-xs font-bold uppercase tracking-[0.2em] text-crimson-500">
+                                HOW I WORK &amp; GUIDE
+                            </p>
+                            <h2 class="font-display text-2xl uppercase tracking-wide text-white mt-1">
+                                WORK PROCESS
+                            </h2>
+                        </div>
+
+                        <ol class="space-y-4">
+                            <li class="flex items-start gap-3.5">
+                                <span class="font-condensed text-xs font-bold text-crimson-500 pt-0.5 shrink-0">01</span>
+                                <div class="w-7 h-7 rounded bg-obsidian-800 border border-white/10 flex items-center justify-center text-zinc-300 shrink-0">
+                                    <i data-lucide="search" class="w-3.5 h-3.5"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-condensed text-sm font-bold uppercase tracking-wider text-white">DISCOVER</h3>
+                                    <p class="text-xs text-zinc-400 mt-0.5">Understand your goals, campaign targets, sample needs, or Forex learning level.</p>
+                                </div>
+                            </li>
+
+                            <li class="flex items-start gap-3.5">
+                                <span class="font-condensed text-xs font-bold text-crimson-500 pt-0.5 shrink-0">02</span>
+                                <div class="w-7 h-7 rounded bg-obsidian-800 border border-white/10 flex items-center justify-center text-zinc-300 shrink-0">
+                                    <i data-lucide="bar-chart-2" class="w-3.5 h-3.5"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-condensed text-sm font-bold uppercase tracking-wider text-white">ANALYZE</h3>
+                                    <p class="text-xs text-zinc-400 mt-0.5">Research keywords, audience intent, website layouts, or Forex market structure.</p>
+                                </div>
+                            </li>
+
+                            <li class="flex items-start gap-3.5">
+                                <span class="font-condensed text-xs font-bold text-crimson-500 pt-0.5 shrink-0">03</span>
+                                <div class="w-7 h-7 rounded bg-obsidian-800 border border-white/10 flex items-center justify-center text-zinc-300 shrink-0">
+                                    <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-condensed text-sm font-bold uppercase tracking-wider text-white">STRATEGIZE</h3>
+                                    <p class="text-xs text-zinc-400 mt-0.5">Plan ad structure, content angles, sample previews, or money &amp; risk rules.</p>
+                                </div>
+                            </li>
+
+                            <li class="flex items-start gap-3.5">
+                                <span class="font-condensed text-xs font-bold text-crimson-500 pt-0.5 shrink-0">04</span>
+                                <div class="w-7 h-7 rounded bg-obsidian-800 border border-white/10 flex items-center justify-center text-zinc-300 shrink-0">
+                                    <i data-lucide="rocket" class="w-3.5 h-3.5"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-condensed text-sm font-bold uppercase tracking-wider text-white">EXECUTE</h3>
+                                    <p class="text-xs text-zinc-400 mt-0.5">Launch campaigns, share website samples, or deliver clear step-by-step guidance.</p>
+                                </div>
+                            </li>
+
+                            <li class="flex items-start gap-3.5">
+                                <span class="font-condensed text-xs font-bold text-crimson-500 pt-0.5 shrink-0">05</span>
+                                <div class="w-7 h-7 rounded bg-obsidian-800 border border-white/10 flex items-center justify-center text-zinc-300 shrink-0">
+                                    <i data-lucide="sliders" class="w-3.5 h-3.5"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-condensed text-sm font-bold uppercase tracking-wider text-white">OPTIMIZE</h3>
+                                    <p class="text-xs text-zinc-400 mt-0.5">Refine performance, review feedback, and maintain disciplined risk control.</p>
+                                </div>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <!-- Right Column (4 cols): Crimson Red Quote / Mentorship Callout Card -->
+                    <div class="lg:col-span-4 py-12 lg:pl-8 flex flex-col justify-between crimson-panel relative reveal-item">
+                        <div>
+                            <span class="font-display text-5xl text-white/80 leading-none select-none">&ldquo;</span>
+                            <blockquote class="mt-2 text-lg sm:text-xl font-medium text-white leading-snug">
+                                Consistent growth comes from disciplined strategy, clear positioning, and strict risk control—whether scaling ads or learning Forex.
+                            </blockquote>
+                        </div>
+
+                        <div class="pt-8 mt-6 border-t border-white/15 flex items-end justify-between">
+                            <div>
+                                <p class="font-script text-3xl text-white leading-none">Rifat Hasan</p>
+                                <p class="font-condensed text-[11px] uppercase tracking-[0.16em] text-zinc-200/80 mt-2">
+                                    LET'S BUILD SOMETHING SOLID TOGETHER
+                                </p>
+                            </div>
+                            <span class="w-2.5 h-2.5 bg-white rotate-45"></span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BOTTOM 'LET'S WORK TOGETHER' SECTION WITH DIRECT CONTACT & WORKING INQUIRY FORM -->
+        <section id="work-together" class="py-16 lg:py-20 bg-[#08080a]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+                    <!-- Left Column: Let's Work Together & Contact Details -->
+                    <div class="lg:col-span-5 space-y-6 reveal-item">
+                        <div>
+                            <p class="font-condensed text-xs font-bold uppercase tracking-[0.2em] text-crimson-500">
+                                DIRECT INQUIRY &amp; HELP
+                            </p>
+                            <h2 class="font-display text-4xl sm:text-5xl uppercase text-white leading-[0.98] mt-2">
+                                LET'S WORK<br>
+                                <span class="text-crimson-500">TOGETHER</span>
+                            </h2>
+                            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed mt-4">
+                                Need help with Meta or Google Ads, keyword research, content marketing, a website sample, or Forex market analysis, money/risk management, and beginner course guidance? Send a direct message below.
+                            </p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <a href="mailto:instagramgmail06@gmail.com" class="flex items-center gap-3.5 p-3.5 rounded-lg bg-obsidian-800 border border-white/10 hover:border-crimson-600/60 transition-colors">
+                                <div class="w-9 h-9 rounded bg-obsidian-950 border border-white/10 flex items-center justify-center text-crimson-500 shrink-0">
+                                    <i data-lucide="mail" class="w-4 h-4"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <p class="font-condensed text-[10px] uppercase tracking-[0.16em] text-zinc-400">GMAIL</p>
+                                    <p class="text-xs sm:text-sm font-semibold text-white truncate">instagramgmail06@gmail.com</p>
+                                </div>
+                            </a>
+
+                            <a href="https://wa.me/88018591467060" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 p-3.5 rounded-lg bg-obsidian-800 border border-white/10 hover:border-crimson-600/60 transition-colors">
+                                <div class="w-9 h-9 rounded bg-obsidian-950 border border-white/10 flex items-center justify-center text-crimson-500 shrink-0">
+                                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <p class="font-condensed text-[10px] uppercase tracking-[0.16em] text-zinc-400">WHATSAPP</p>
+                                    <p class="text-xs sm:text-sm font-semibold text-white truncate">018591467060</p>
+                                </div>
+                            </a>
+
+                            <div class="flex items-center gap-3.5 p-3.5 rounded-lg bg-obsidian-800 border border-white/10">
+                                <div class="w-9 h-9 rounded bg-obsidian-950 border border-white/10 flex items-center justify-center text-crimson-500 shrink-0">
+                                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <p class="font-condensed text-[10px] uppercase tracking-[0.16em] text-zinc-400">LOCATION &amp; AVAILABILITY</p>
+                                    <p class="text-xs sm:text-sm font-semibold text-white truncate">Narail, Bangladesh &bull; Available Worldwide</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="text-[11px] text-zinc-500 leading-relaxed">
+                            Note: Forex market analysis, money &amp; risk management, and beginner course support are provided for educational guidance. Trading carries financial risk.
+                        </p>
+                    </div>
+
+                    <!-- Right Column: Quick Inquiry Form -->
+                    <div class="lg:col-span-7 reveal-item">
+                        <div class="rounded-lg bg-obsidian-800 border border-white/10 p-6 sm:p-8">
+                            <div class="flex items-center justify-between gap-2 mb-6 pb-4 border-b border-white/10">
+                                <div>
+                                    <h3 class="font-display text-2xl uppercase tracking-wide text-white">QUICK INQUIRY FORM</h3>
+                                    <p class="text-xs text-zinc-400 mt-0.5">Send directly to WhatsApp (018591467060) or Gmail (instagramgmail06@gmail.com).</p>
+                                </div>
+                                <span class="w-2.5 h-2.5 bg-crimson-500 rotate-45 shrink-0"></span>
+                            </div>
+
+                            <form id="contact-inquiry-form" class="space-y-4">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="sender-name" class="block font-condensed text-xs font-bold uppercase tracking-[0.14em] text-zinc-300 mb-1.5">
+                                            YOUR NAME *
+                                        </label>
+                                        <input
+                                            type="text"
+                                            id="sender-name"
+                                            required
+                                            placeholder="e.g., Tanvir Ahmed"
+                                            class="w-full px-3.5 py-2.5 rounded bg-obsidian-950 border border-white/15 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-crimson-500"
+                                        >
+                                    </div>
+
+                                    <div>
+                                        <label for="inquiry-topic" class="block font-condensed text-xs font-bold uppercase tracking-[0.14em] text-zinc-300 mb-1.5">
+                                            TOPIC / SERVICE *
+                                        </label>
+                                        <select
+                                            id="inquiry-topic"
+                                            class="w-full px-3.5 py-2.5 rounded bg-obsidian-950 border border-white/15 text-sm text-white focus:outline-none focus:border-crimson-500"
+                                        >
+                                            <option value="Meta & Google Ads + Keyword Research">Meta &amp; Google Ads + Keyword Research</option>
+                                            <option value="Content Marketing & Website Samples">Content Marketing &amp; Website Samples</option>
+                                            <option value="Forex Market Analysis & Mentorship">Forex Market Analysis &amp; Mentorship</option>
+                                            <option value="Money & Risk Management + Beginner Course">Money &amp; Risk Management + Beginner Course</option>
+                                            <option value="General Help & Consultation">General Help &amp; Consultation</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="sender-email" class="block font-condensed text-xs font-bold uppercase tracking-[0.14em] text-zinc-300 mb-1.5">
+                                        YOUR EMAIL OR WHATSAPP (OPTIONAL)
+                                    </label>
+                                    <input
+                                        type="text"
+                                        id="sender-email"
+                                        placeholder="you@example.com or WhatsApp number"
+                                        class="w-full px-3.5 py-2.5 rounded bg-obsidian-950 border border-white/15 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-crimson-500"
+                                    >
+                                </div>
+
+                                <div>
+                                    <label for="inquiry-message" class="block font-condensed text-xs font-bold uppercase tracking-[0.14em] text-zinc-300 mb-1.5">
+                                        MESSAGE / DETAILS *
+                                    </label>
+                                    <textarea
+                                        id="inquiry-message"
+                                        rows="4"
+                                        required
+                                        placeholder="Tell Mohammad Rifat Hasan about your campaign, website sample request, or Forex trading question..."
+                                        class="w-full px-3.5 py-2.5 rounded bg-obsidian-950 border border-white/15 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-crimson-500"
+                                    ></textarea>
+                                </div>
+
+                                <div id="inquiry-feedback" class="hidden p-3 rounded bg-crimson-950/60 border border-crimson-600/40 text-xs text-zinc-200"></div>
+
+                                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                                    <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-crimson-700 hover:bg-crimson-600 text-white font-condensed text-xs sm:text-sm font-bold uppercase tracking-[0.16em] transition-colors">
+                                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                        <span>SEND VIA WHATSAPP</span>
+                                    </button>
+                                    <button type="button" id="send-mailto-btn" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-obsidian-950 hover:bg-obsidian-700 border border-white/15 text-white font-condensed text-xs sm:text-sm font-bold uppercase tracking-[0.16em] transition-colors">
+                                        <i data-lucide="mail" class="w-4 h-4 text-crimson-500"></i>
+                                        <span>SEND VIA EMAIL</span>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/10 bg-[#050507] py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-400">
+            <p class="font-condensed uppercase tracking-[0.14em]">
+                &copy; 2026 MOHAMMAD RIFAT HASAN &bull; DIGITAL MARKETING &amp; FOREX PORTFOLIO
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="mailto:instagramgmail06@gmail.com" class="hover:text-white transition-colors">instagramgmail06@gmail.com</a>
+                <span>&bull;</span>
+                <a href="https://wa.me/88018591467060" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">018591467060</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize Lucide icons safely
+            try {
+                if (window.lucide && typeof window.lucide.createIcons === 'function') {
+                    window.lucide.createIcons();
+                }
+            } catch (err) {
+                console.error('Lucide icon initialization failed:', err);
+            }
+
+            // Mobile navigation toggle
+            const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+            const mobileNav = document.getElementById('mobile-nav');
+            if (mobileMenuToggle && mobileNav) {
+                mobileMenuToggle.addEventListener('click', () => {
+                    mobileNav.classList.toggle('hidden');
+                });
+
+                mobileNav.querySelectorAll('.mobile-link').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileNav.classList.add('hidden');
+                    });
+                });
+            }
+
+            // Initialize scroll reveals
+            setupScrollReveals();
+        });
+
+        // Scroll Reveal with IntersectionObserver + Immediate Check + Safety Timeout
+        function setupScrollReveals() {
+            const items = document.querySelectorAll('.reveal-item');
+            if (!items.length) return;
+
+            const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (reducedMotion || !('IntersectionObserver' in window)) {
+                items.forEach(el => el.classList.add('is-visible'));
+                return;
+            }
+
+            const revealVisibleItems = () => {
+                const vh = window.innerHeight || document.documentElement.clientHeight;
+                items.forEach(el => {
+                    const rect = el.getBoundingClientRect();
+                    if (rect.top < vh * 0.96) {
+                        el.classList.add('is-visible');
+                    }
+                });
+            };
+
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.08,
+                rootMargin: '0px 0px -20px 0px'
+            });
+
+            items.forEach(el => observer.observe(el));
+
+            // Run immediate check and fallback timer so no element stays stuck invisible
+            revealVisibleItems();
+            window.addEventListener('scroll', revealVisibleItems, { passive: true });
+            setTimeout(() => {
+                items.forEach(el => el.classList.add('is-visible'));
+            }, 1400);
+        }
+
+        // Portrait Safe Blending, SVG Fallback & Local Photo Upload Preview
+        const portraitImg = document.getElementById('hero-portrait-img');
+        const portraitSvgFallback = document.getElementById('portrait-svg-fallback');
+        const portraitInput = document.getElementById('portrait-file-input');
+
+        function showPortraitImage() {
+            if (!portraitImg) return;
+            portraitImg.classList.remove('hidden');
+            if (portraitSvgFallback) {
+                portraitSvgFallback.classList.add('hidden');
+                portraitSvgFallback.classList.remove('flex');
+            }
+        }
+
+        function showPortraitSvgFallback() {
+            if (portraitImg) {
+                portraitImg.classList.add('hidden');
+            }
+            if (portraitSvgFallback) {
+                portraitSvgFallback.classList.remove('hidden');
+                portraitSvgFallback.classList.add('flex');
+            }
+        }
+
+        if (portraitImg) {
+            portraitImg.addEventListener('load', () => {
+                if (portraitImg.naturalWidth > 0) {
+                    showPortraitImage();
+                } else {
+                    showPortraitSvgFallback();
+                }
+            });
+
+            portraitImg.addEventListener('error', () => {
+                showPortraitSvgFallback();
+            });
+
+            if (portraitImg.complete) {
+                if (portraitImg.naturalWidth > 0) {
+                    showPortraitImage();
+                } else {
+                    showPortraitSvgFallback();
+                }
+            }
+        }
+
+        if (portraitInput && portraitImg) {
+            portraitInput.addEventListener('change', (event) => {
+                const file = event.target.files && event.target.files[0];
+                if (!file) return;
+                try {
+                    const previewUrl = URL.createObjectURL(file);
+                    showPortraitImage();
+                    portraitImg.src = previewUrl;
+                } catch (err) {
+                    console.error('Failed to preview uploaded portrait:', err);
+                    showPortraitSvgFallback();
+                }
+            });
+        }
+
+        // Copy helper using execCommand fallback safe for iframes
+        function copyText(text, buttonEl) {
+            try {
+                const tempInput = document.createElement('input');
+                tempInput.value = text;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempInput);
+
+                if (buttonEl) {
+                    const prev = buttonEl.textContent;
+                    buttonEl.textContent = 'Copied';
+                    setTimeout(() => {
+                        buttonEl.textContent = prev;
+                    }, 1500);
+                }
+            } catch (err) {
+                console.error('Copy failed:', err);
+            }
+        }
+
+        // Preselect inquiry topic when clicking a showcase card action
+        function preselectTopic(topicValue) {
+            const select = document.getElementById('inquiry-topic');
+            if (!select) return;
+            for (let i = 0; i < select.options.length; i++) {
+                if (select.options[i].value === topicValue) {
+                    select.selectedIndex = i;
+                    break;
+                }
+            }
+        }
+
+        // Inquiry Form Handlers (WhatsApp & Mailto)
+        const inquiryForm = document.getElementById('contact-inquiry-form');
+        const mailtoBtn = document.getElementById('send-mailto-btn');
+        const feedbackBox = document.getElementById('inquiry-feedback');
+
+        function validateInquiry() {
+            const nameInput = document.getElementById('sender-name');
+            const topicSelect = document.getElementById('inquiry-topic');
+            const contactInput = document.getElementById('sender-email');
+            const messageInput = document.getElementById('inquiry-message');
+
+            const name = nameInput ? nameInput.value.trim() : '';
+            const topic = topicSelect ? topicSelect.value : 'General Help & Consultation';
+            const contactBack = contactInput ? contactInput.value.trim() : '';
+            const message = messageInput ? messageInput.value.trim() : '';
+
+            if (!name || !message) {
+                if (feedbackBox) {
+                    feedbackBox.textContent = 'Please enter your name and message before sending.';
+                    feedbackBox.classList.remove('hidden');
+                }
+                return null;
+            }
+
+            if (feedbackBox) {
+                feedbackBox.classList.add('hidden');
+            }
+            return { name, topic, contactBack, message };
+        }
+
+        if (inquiryForm) {
+            inquiryForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const payload = validateInquiry();
+                if (!payload) return;
+
+                const composed =
+                    `Hello Mohammad Rifat Hasan,\n` +
+                    `Name: ${payload.name}\n` +
+                    `Topic: ${payload.topic}\n` +
+                    (payload.contactBack ? `Contact: ${payload.contactBack}\n` : '') +
+                    `Message: ${payload.message}`;
+
+                const waUrl = `https://wa.me/88018591467060?text=${encodeURIComponent(composed)}`;
+                window.open(waUrl, '_blank', 'noopener,noreferrer');
+                if (feedbackBox) {
+                    feedbackBox.textContent = 'Opening WhatsApp (018591467060) with your pre-filled inquiry.';
+                    feedbackBox.classList.remove('hidden');
+                }
+            });
+        }
+
+        if (mailtoBtn) {
+            mailtoBtn.addEventListener('click', () => {
+                const payload = validateInquiry();
+                if (!payload) return;
+
+                const subject = `${payload.topic} — Inquiry from ${payload.name}`;
+                const body =
+                    `Name: ${payload.name}\n` +
+                    `Topic: ${payload.topic}\n` +
+                    (payload.contactBack ? `Contact: ${payload.contactBack}\n` : '') +
+                    `\nMessage:\n${payload.message}`;
+
+                const mailtoUrl = `mailto:instagramgmail06@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+                window.location.href = mailtoUrl;
+                if (feedbackBox) {
+                    feedbackBox.textContent = 'Opening your email app to send to instagramgmail06@gmail.com.';
+                    feedbackBox.classList.remove('hidden');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
